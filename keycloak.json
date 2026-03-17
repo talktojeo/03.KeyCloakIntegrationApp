@@ -1,0 +1,8 @@
+{
+  "realm": "hi5code",
+  "auth-server-url": "https://keycloak.home/",
+  "ssl-required": "external",
+  "resource": "hi5code-js",
+  "public-client": true,
+  "confidential-port": 0
+}
